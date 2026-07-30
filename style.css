@@ -1,0 +1,195 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f8f9fa;
+}
+
+/* Navbar */
+
+.navbar-brand{
+    color:#ffc107 !important;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:#ffc107 !important;
+}
+
+/* Carousel */
+
+.carousel-img{
+    height:90vh;
+    object-fit:cover;
+    filter:brightness(60%);
+}
+
+.carousel-caption{
+    bottom:28%;
+}
+
+.carousel-caption h1{
+    font-size:60px;
+    font-weight:bold;
+}
+
+.carousel-caption p{
+    font-size:22px;
+}
+
+/* About */
+
+#about{
+    padding-top:80px;
+    padding-bottom:80px;
+}
+
+#about img{
+    border-radius:15px;
+}
+
+#about h2{
+    color:#dc3545;
+}
+
+/* Menu */
+
+#menu{
+    padding:80px 0;
+}
+
+.food-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:330px;
+    border:none;
+    overflow:hidden;
+    transition:.4s;
+    border-radius:15px;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+}
+
+.card img{
+    height:220px;
+    object-fit:cover;
+}
+
+.card-body{
+    text-align:center;
+}
+
+.card h4{
+    color:#dc3545;
+}
+
+.order-btn{
+    width:100%;
+}
+
+/* Footer */
+
+footer{
+    margin-top:80px;
+}
+
+footer a{
+    transition:.3s;
+}
+
+footer a:hover{
+    color:#ffc107 !important;
+}
+
+footer p{
+    margin-top:10px;
+}
+
+/* Buttons */
+
+.btn-warning{
+    transition:.3s;
+}
+
+.btn-warning:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.carousel-caption h1{
+    font-size:40px;
+}
+
+.carousel-caption p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.carousel-img{
+    height:60vh;
+}
+
+.carousel-caption{
+    bottom:20%;
+}
+
+.carousel-caption h1{
+    font-size:28px;
+}
+
+.carousel-caption p{
+    font-size:15px;
+}
+
+.food-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:95%;
+}
+
+}
+
+@media(max-width:576px){
+
+.carousel-caption{
+    bottom:15%;
+}
+
+.carousel-caption .btn{
+    margin-top:10px;
+}
+
+.navbar-brand{
+    font-size:24px;
+}
+
+}
